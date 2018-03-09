@@ -12,11 +12,12 @@ This is a client-side prototype to manage code versions, on the web server its f
 
 Next: css seem the next application for VH20 : it will allow to focus on css rules for one browser while a css file could be set for another user-agent.
 
-Harder: the HTML code structure itself, div to nav/nav to div : ? Do I start on last html spec or the older one such as html 2.0 where quite all tags still exist ?  
-
+Harder: the HTML code structure itself, div to nav/nav to div : ? Do I start on last html spec or the older one such as html 2.0 where quite all tags still exist ?
 Fact: the document has been parsed before I can run a client-side script on the html code.
 Mandatory: must run on real long files : the reference is the single-page version of the html spec.
-
-
+For html? Write it using v2 elements, all divs: then it mean that for a jQuery or bootstrap code you need a code that apply the coding to perform ? And on long content pages... This will introduce the same effect than loading a css later in the body, changes in page font will be visible when applied ? ... this side-effect is worse than not having the possibility to write an onload event (side-effect when loading us code) in page application code...  Its dynamic ? Or too much: the base code will hold div for each “part”, each “part” will have a us code that re-write the html code: attributes, manipulations,...
+- need to formulate one document - the base content
+- need then to write js code : these 2 points are nowadays coupled when you start a solution! It is going back in programming techniques
+- I have a base document with one div with a list of links : for one or several browsers, a step (for sure among several) will be to add a nav around those links... : that’s the kind of programming I’m going to with this approach... +++practice native browser languages ; ——-development productivity ; 000quality : ——-the processing after page parsing , +++after process:the browser loaded only needed code for rendering... 
 
 
